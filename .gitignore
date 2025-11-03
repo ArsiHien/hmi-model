@@ -1,0 +1,12 @@
+code/
+
+/env/
+venv/
+
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.gradio/
+.ipynb_checkpoints/
+.DS_Store
